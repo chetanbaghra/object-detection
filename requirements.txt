@@ -1,0 +1,15 @@
+opencv-python
+numpy
+matplotlib
+pillow
+ultralytics
+torch
+torchvision
+tqdm
+pyyaml
+requests
+scipy
+psutil
+py-cpuinfo
+seaborn
+pandas
